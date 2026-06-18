@@ -1,0 +1,7 @@
+invoice_id,customer_name,contact_first,contact_email,contact_phone,consent_to_text,amount_usd,days_past_due,invoice_status,customer_reply,reminders_sent,account_owner
+INV-1001,Beacon Design Co,Ava,ava@beacondesign.example,+13105550101,TRUE,4800,-5,unpaid,,0,J. Rivera
+INV-1002,Northstar Media,Ben,ben@northstar.example,+12135550102,FALSE,12500,3,unpaid,,0,J. Rivera
+INV-1003,Cobalt Labs,Cleo,cleo@cobaltlabs.example,+14155550103,TRUE,9200,16,unpaid,,2,J. Rivera
+INV-1004,Drift Logistics,Dev,dev@driftlog.example,+17145550104,TRUE,21000,22,unpaid,"I think there's an error on this invoice - we were quoted a lower rate",3,J. Rivera
+INV-1005,Ember Retail,Eli,eli@emberretail.example,+16195550105,TRUE,6700,48,unpaid,,5,J. Rivera
+INV-1006,Fable Studios,Fia,fia@fablestudios.example,+18185550106,TRUE,3100,12,paid,,2,J. Rivera
